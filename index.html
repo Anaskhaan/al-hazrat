@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alhazrat Lil Hajj wa Umrah - Your Spiritual Journey Awaits</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <style>
+      /* ===== RESET & BASE STYLES ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: #0d4a7d;
+        --secondary: #1a7890;
+        --accent: #d4af37;
+        --light: #f8f5f0;
+        --dark: #1a2b3c;
+        --text: #2c3e50;
+        --text-light: #5d7592;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--light);
+        color: var(--text);
+        overflow-x: hidden;
+        line-height: 1.7;
+        scroll-behavior: smooth;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5 {
+        font-family: "Playfair Display", serif;
+        color: var(--primary);
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .section {
+        padding: 100px 0;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 60px;
+        position: relative;
+      }
+
+      .section-title h2 {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+      }
+
+      .section-title h2::after {
+        content: "";
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background: linear-gradient(to right, var(--primary), var(--accent));
+        border-radius: 2px;
+      }
+
+      .section-title p {
+        font-size: 1.2rem;
+        color: var(--text-light);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      /* ===== NAVBAR ===== */
+      header {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 2px 30px rgba(13, 74, 125, 0.1);
+        position: fixed;
+        top: 0;
+        z-index: 1000;
+        transition: all 0.4s ease;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.2rem 2rem;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+
+      .logo-icon {
+        width: 45px;
+        height: 45px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        box-shadow: 0 4px 15px rgba(13, 74, 125, 0.3);
+      }
+
+      .logo-icon::before {
+        content: "🕋";
+        font-size: 22px;
+        color: white;
+      }
+
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .logo-main {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1;
+      }
+
+      .logo-sub {
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: var(--secondary);
+        line-height: 1;
+        margin-top: 2px;
+        letter-spacing: 1px;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 2.5rem;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 500;
+        transition: all 0.3s ease;
+        position: relative;
+        padding: 5px 0;
+        font-size: 1.05rem;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(to right, var(--primary), var(--accent));
+        transition: width 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--primary);
+      }
+
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      /* ===== MODERN HERO SECTION ===== */
+      .hero {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .hero .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .hero-slide {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* Enhanced gradient overlay with depth */
+      .hero-slide::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(13, 74, 125, 0.85) 0%,
+          rgba(26, 42, 60, 0.7) 100%
+        );
+        z-index: 1;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        color: #fff;
+        max-width: 900px;
+        padding: 0 30px;
+        animation: fadeInUp 1s ease-in-out;
+      }
+
+      .hero-content h1 {
+        font-size: 4rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        margin-bottom: 20px;
+        background: linear-gradient(to right, #ffffff, #f8f5f0);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        line-height: 1.2;
+      }
+
+      .hero-content .tagline {
+        font-size: 1.8rem;
+        font-weight: 400;
+        color: #ffffff;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        margin-bottom: 25px;
+        line-height: 1.4;
+        font-style: italic;
+      }
+
+      .hero-content p {
+        font-size: 1.3rem;
+        color: #e6f2ff;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+        margin-bottom: 15px;
+        line-height: 1.6;
+        font-weight: 300;
+      }
+
+      .prayer-overlay {
+        position: absolute;
+        bottom: 30px;
+        right: 30px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 15px 25px;
+        border-radius: 10px;
+        color: white;
+        font-size: 1.1rem;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        z-index: 3;
+      }
+
+      /* Enhanced Swiper controls */
+      .swiper-button-next,
+      .swiper-button-prev {
+        color: #fff;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        margin-top: -30px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .swiper-button-next:after,
+      .swiper-button-prev:after {
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+
+      .swiper-button-next:hover,
+      .swiper-button-prev:hover {
+        background: rgba(255, 255, 255, 0.25);
+        transform: scale(1.1);
+      }
+
+      .swiper-pagination {
+        bottom: 30px !important;
+      }
+
+      .swiper-pagination-bullet {
+        width: 12px;
+        height: 12px;
+        background: #fff;
+        opacity: 0.5;
+        transition: all 0.3s ease;
+      }
+
+      .swiper-pagination-bullet-active {
+        background: var(--accent);
+        opacity: 1;
+        transform: scale(1.2);
+      }
+
+      /* ===== ABOUT SECTION ===== */
+      .about {
+        background: linear-gradient(135deg, #f8f5f0 0%, #e8f4f8 100%);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .about::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%230d4a7d' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        opacity: 0.5;
+      }
+
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .about-text h2 {
+        font-size: 2.5rem;
+        margin-bottom: 25px;
+        color: var(--primary);
+      }
+
+      .about-text p {
+        margin-bottom: 20px;
+        font-size: 1.1rem;
+        color: var(--text);
+        line-height: 1.8;
+      }
+
+      .enrollment-badge {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 25px 0;
+        box-shadow: 0 4px 15px rgba(13, 74, 125, 0.3);
+      }
+
+      .about-image {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(13, 74, 125, 0.2);
+        height: 500px;
+      }
+
+      .about-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .about-image:hover img {
+        transform: scale(1.05);
+      }
+
+      /* ===== SERVICES SECTION ===== */
+      .services {
+        background: white;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .service-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(13, 74, 125, 0.1);
+        transition: all 0.4s ease;
+        border: 1px solid #e8f4f8;
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(13, 74, 125, 0.15);
+      }
+
+      .service-image {
+        height: 200px;
+        overflow: hidden;
+      }
+
+      .service-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .service-card:hover .service-image img {
+        transform: scale(1.1);
+      }
+
+      .service-content {
+        padding: 30px;
+      }
+
+      .service-icon {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: var(--primary);
+      }
+
+      .service-content h3 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        color: var(--primary);
+      }
+
+      .service-content p {
+        color: var(--text-light);
+        margin-bottom: 20px;
+        line-height: 1.7;
+      }
+
+      /* ===== MESSAGE SECTION ===== */
+      .message {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--secondary) 100%
+        );
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .message::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        opacity: 0.3;
+      }
+
+      .message .section-title h2 {
+        color: white;
+      }
+
+      .message .section-title p {
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .message-content {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        padding: 50px;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      .message-content p {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .signature {
+        text-align: center;
+        margin-top: 30px;
+        font-style: italic;
+        font-size: 1.3rem;
+        color: var(--accent);
+        font-weight: 500;
+      }
+
+      /* ===== GALLERY SECTION ===== */
+      .gallery {
+        background: linear-gradient(135deg, #f8f5f0 0%, #e8f4f8 100%);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .gallery-item {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(13, 74, 125, 0.1);
+        transition: all 0.4s ease;
+        position: relative;
+        height: 300px;
+      }
+
+      .gallery-item::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          transparent,
+          rgba(13, 74, 125, 0.3)
+        );
+        z-index: 1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .gallery-item:hover::before {
+        opacity: 1;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.05);
+      }
+
+      .hajj-form {
+        margin-top: 60px;
+        padding: 40px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border-radius: 20px;
+        color: white;
+        text-align: center;
+        box-shadow: 0 15px 35px rgba(13, 74, 125, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hajj-form::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        opacity: 0.3;
+      }
+
+      .hajj-form p {
+        font-size: 1.4rem;
+        margin-bottom: 25px;
+        color: white;
+        position: relative;
+        z-index: 2;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        color: var(--primary);
+        padding: 16px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.4s ease;
+        box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+        position: relative;
+        overflow: hidden;
+        border: none;
+        cursor: pointer;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+        z-index: 2;
+      }
+
+      .btn:hover {
+        background: #f0f0f0;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.4);
+      }
+
+      /* ===== CONTACT SECTION ===== */
+      .contact {
+        background: white;
+      }
+
+      .contact-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+
+      .contact-info {
+        background: linear-gradient(135deg, #f8f5f0 0%, #e8f4f8 100%);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(13, 74, 125, 0.1);
+      }
+
+      .contact-info h3 {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+        color: var(--primary);
+      }
+
+      .contact-details p {
+        margin-bottom: 20px;
+        font-size: 1.1rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .contact-details i {
+        color: var(--primary);
+        font-size: 1.3rem;
+        margin-top: 3px;
+      }
+
+      .contact-details a {
+        color: var(--text);
+        text-decoration: none;
+        transition: color 0.3s ease;
+        font-weight: 500;
+      }
+
+      .contact-details a:hover {
+        color: var(--primary);
+      }
+
+      .contact-image {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 15px 35px rgba(13, 74, 125, 0.15);
+        height: 500px;
+      }
+
+      .contact-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* ===== ANIMATIONS ===== */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0deg);
+        }
+        33% {
+          transform: translateY(-20px) rotate(120deg);
+        }
+        66% {
+          transform: translateY(10px) rotate(240deg);
+        }
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+        }
+      }
+
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 1s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .slide-up {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: all 1s ease;
+      }
+
+      .slide-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* WhatsApp Floating Button */
+      .whatsapp-float {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        background: #25d366;
+        color: #fff;
+        font-size: 30px;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        transition: all 0.3s ease;
+        animation: pulse 2s infinite;
+      }
+
+      .whatsapp-float:hover {
+        background: #1ebe5d;
+        transform: scale(1.1);
+      }
+
+      /* Footer */
+      footer {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: #fff;
+        text-align: center;
+        padding: 40px 20px;
+        font-size: 1rem;
+      }
+
+      footer p {
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      /* ===== RESPONSIVE DESIGN ===== */
+      @media (max-width: 992px) {
+        .hero-content h1 {
+          font-size: 3rem;
+        }
+        .hero-content .tagline {
+          font-size: 1.5rem;
+        }
+        .hero-content p {
+          font-size: 1.1rem;
+        }
+        .section-title h2 {
+          font-size: 2.4rem;
+        }
+        .about-content,
+        .contact-content {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .about-image,
+        .contact-image {
+          height: 400px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .navbar {
+          flex-direction: column;
+          padding: 1rem;
+        }
+
+        .nav-links {
+          margin-top: 15px;
+          gap: 1rem;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .hero-content h1 {
+          font-size: 2.2rem;
+        }
+
+        .hero-content .tagline {
+          font-size: 1.3rem;
+        }
+
+        .hero-content p {
+          font-size: 1rem;
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+          width: 50px;
+          height: 50px;
+        }
+
+        .section {
+          padding: 70px 0;
+        }
+
+        .section-title h2 {
+          font-size: 2rem;
+        }
+
+        .gallery-grid {
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        .logo-icon {
+          width: 35px;
+          height: 35px;
+        }
+
+        .logo-main {
+          font-size: 1.3rem;
+        }
+
+        .logo-sub {
+          font-size: 0.8rem;
+        }
+
+        .message-content,
+        .contact-info,
+        .hajj-form {
+          padding: 30px;
+        }
+
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .hero-content h1 {
+          font-size: 1.8rem;
+        }
+
+        .hero-content .tagline {
+          font-size: 1.1rem;
+        }
+
+        .hero-content p {
+          font-size: 0.9rem;
+        }
+
+        .hero-content {
+          padding: 0 20px;
+        }
+
+        .section-title h2 {
+          font-size: 1.8rem;
+        }
+
+        .section p {
+          font-size: 1rem;
+        }
+
+        .hajj-form p {
+          font-size: 1.1rem;
+        }
+
+        .whatsapp-float {
+          width: 50px;
+          height: 50px;
+          font-size: 24px;
+          bottom: 20px;
+          right: 20px;
+        }
+
+        .logo {
+          gap: 8px;
+        }
+
+        .logo-icon {
+          width: 30px;
+          height: 30px;
+        }
+
+        .logo-icon::before {
+          font-size: 16px;
+        }
+
+        .logo-main {
+          font-size: 1.1rem;
+        }
+
+        .logo-sub {
+          font-size: 0.7rem;
+        }
+
+        .prayer-overlay {
+          bottom: 20px;
+          right: 20px;
+          padding: 10px 15px;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="#hero" class="logo">
+          <div class="logo-icon"></div>
+          <div class="logo-text">
+            <div class="logo-main">Alhazrat</div>
+            <div class="logo-sub">Hajj & Umrah</div>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#message">Message</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Modern Hero Section (Swiper Slider) -->
+    <section id="hero" class="hero">
+      <div class="swiper heroSwiper">
+        <div class="swiper-wrapper">
+          <!-- Slide 1 -->
+          <div
+            class="swiper-slide hero-slide"
+            style="background-image: url('img/hero1.jpg')"
+          >
+            <div class="hero-content">
+              <h1>Answer the Call of Faith</h1>
+              <p class="tagline">
+                "And proclaim to the people the Hajj" (Quran 22:27)
+              </p>
+              <p>
+                Begin your spiritual journey with trusted guidance and heartfelt
+                devotion
+              </p>
+            </div>
+            <div class="prayer-overlay">
+              <p>May Allah accept your pilgrimage</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="swiper-slide hero-slide"
+            style="background-image: url('img/hero2.jpg')"
+          >
+            <div class="hero-content">
+              <h1>A Journey of Purification</h1>
+              <p class="tagline">
+                "So that they may witness benefits for themselves" (Quran 22:28)
+              </p>
+              <p>
+                Experience spiritual renewal in the sacred lands of Mecca and
+                Medina
+              </p>
+            </div>
+            <div class="prayer-overlay">
+              <p>May your sins be washed away</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="swiper-slide hero-slide"
+            style="background-image: url('img/hero4.jpg')"
+          >
+            <div class="hero-content">
+              <h1>Walk in the Footsteps of Prophets</h1>
+              <p class="tagline">
+                "The first House established for mankind was that at Makkah"
+                (Quran 3:96)
+              </p>
+              <p>
+                Connect with centuries of faith in the holiest sites of Islam
+              </p>
+            </div>
+            <div class="prayer-overlay">
+              <p>Peace and blessings upon you</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Sacred Mission</h2>
+          <p>
+            Guiding pilgrims on their spiritual journey since 2006 with faith,
+            integrity, and devotion
+          </p>
+        </div>
+
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Serving the Guests of Allah</h2>
+            <p>
+              At Alhazrat Lil Hajj wa Umrah, we consider it our sacred duty to
+              serve those who answer the call of Allah. Founded in 2006, our
+              organization has been blessed to assist thousands of pilgrims in
+              fulfilling their religious obligations with ease and devotion.
+            </p>
+            <p>
+              We are honored to be officially licensed by the Ministry of
+              Religious Affairs and Interfaith Harmony, Government of Pakistan,
+              ensuring that every aspect of your journey complies with the
+              highest standards of religious and regulatory requirements.
+            </p>
+
+            <div class="enrollment-badge">Official Enrollment Number: 1177</div>
+
+            <p>
+              In accordance with the directives from the Ministry of Hajj and
+              Umrah, Saudi Arabia, we operate in close coordination with our
+              designated Munazzam company,
+              <strong>Al-Ajeer Munazzam (Pvt) Ltd.</strong>, ensuring your
+              spiritual journey is seamless from beginning to end.
+            </p>
+          </div>
+
+          <div class="about-image">
+            <img src="img/hajj-pilgrims.jpg" alt="Pilgrims at Mecca" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Spiritual Services</h2>
+          <p>Comprehensive care for every step of your sacred journey</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-image">
+              <img src="img/hajj.jpg" alt="Hajj Package" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon">🕋</div>
+              <h3>Complete Hajj Packages</h3>
+              <p>
+                Comprehensive spiritual journeys including all rituals with
+                expert guidance, accommodation near Haram, and transportation
+                between holy sites.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-image">
+              <img src="img/umrah.jpg" alt="Umrah Service" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon">🕌</div>
+              <h3>Blessed Umrah Journeys</h3>
+              <p>
+                Year-round spiritual retreats with flexible packages, visa
+                processing, flights, hotels, and religious guidance for your
+                minor pilgrimage.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-image">
+              <img src="img/guidence.webp" alt="Religious Guidance" />
+            </div>
+            <div class="service-content">
+              <div class="service-icon">📖</div>
+              <h3>Religious Guidance</h3>
+              <p>
+                Knowledgeable scholars and guides to help you understand and
+                properly perform all rituals, ensuring your worship is accepted.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="section message">
+      <div class="container">
+        <div class="section-title">
+          <h2>A Message from Our Heart</h2>
+          <p>Words of faith and commitment from our leadership</p>
+        </div>
+
+        <div class="message-content">
+          <p>
+            "Bismillah hir Rahman nir Rahim. In the name of Allah, the Most
+            Gracious, the Most Merciful.
+          </p>
+          <p>
+            Serving the guests of Allah is not merely our profession—it is our
+            calling, our worship, and our greatest honor. Each pilgrim who
+            entrusts us with their spiritual journey becomes part of our
+            extended family, and we treat their aspirations with the reverence
+            they deserve.
+          </p>
+          <p>
+            We understand that your pilgrimage is a once-in-a-lifetime
+            opportunity to connect with your Creator, to seek forgiveness, and
+            to renew your faith. That is why we approach every detail with
+            sincerity, ensuring that your focus remains on worship while we
+            handle the worldly arrangements with excellence and integrity.
+          </p>
+          <p>
+            May Allah accept your intentions, purify your hearts, and grant you
+            the pilgrimage of your dreams. We consider it our sacred duty to
+            make your journey as smooth and spiritually rewarding as possible."
+          </p>
+          <div class="signature">— Asmat Ullah, Chief Executive Officer</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sacred Moments Captured</h2>
+          <p>Witness the spiritual journeys of our blessed pilgrims</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="img/hero3.jpg" alt="Kaaba during Hajj" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/during-prayer.webp" alt="Pilgrims in prayer" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/day-arafah.jpg" alt="Day of Arafat" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/zamzam.webp" alt="Drinking Zamzam water" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/group.jpg" alt="Pilgrim group photo" />
+          </div>
+          <div class="gallery-item">
+            <img src="img/mosque.jpg" alt="Prophet's Mosque in Medina" />
+          </div>
+        </div>
+
+        <div class="hajj-form">
+          <p>Begin Your Spiritual Journey Today</p>
+          <a href="#contact" class="btn">Schedule a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Begin Your Blessed Journey</h2>
+          <p>Contact us to start planning your spiritual pilgrimage</p>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <div class="contact-details">
+              <p>
+                <i class="bx bx-current-location"></i>
+                <span
+                  ><strong>Address:</strong> 22 Cantt Market, Bannu,
+                  Pakistan</span
+                >
+              </p>
+              <p>
+                <i class="bx bx-user"></i>
+                <span><strong>Contact Person:</strong> Farzand Habib</span>
+              </p>
+              <p>
+                <i class="bx bx-envelope"></i>
+                <span
+                  ><strong>Email:</strong>
+                  <a href="mailto:alhazratlilhajj@hotmail.com"
+                    >alhazratlilhajj@hotmail.com</a
+                  >
+                </span>
+              </p>
+              <p>
+                <i class="bx bx-phone"></i>
+                <span
+                  ><strong>Mobile:</strong>
+                  <a href="tel:+923005885549">+92 300 5885549</a>
+                </span>
+              </p>
+              <p>
+                <i class="bx bx-building"></i>
+                <span><strong>Office:</strong> 0928-620077</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-image">
+            <img src="img/office.jpeg" alt="Our Office" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/923005885549" target="_blank" class="whatsapp-float">
+      <i class="bx bxl-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        © 2025 Alhazrat Lil Hajj wa Umrah (Pvt) Ltd. | Serving the Guests of
+        Allah Since 2006
+      </p>
+      <p>May Allah accept all our prayers and pilgrimages</p>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      // Initialize Swiper
+      var swiper = new Swiper(".heroSwiper", {
+        loop: true,
+        speed: 1000,
+        autoplay: {
+          delay: 7000,
+          disableOnInteraction: false,
+        },
+        effect: "fade",
+        fadeEffect: {
+          crossFade: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+
+      // Scroll animations
+      document.addEventListener("DOMContentLoaded", function () {
+        const fadeElements = document.querySelectorAll(".fade-in");
+        const slideElements = document.querySelectorAll(".slide-up");
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+
+        fadeElements.forEach((el) => observer.observe(el));
+        slideElements.forEach((el) => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener("scroll", function () {
+          const header = document.querySelector("header");
+          if (window.scrollY > 50) {
+            header.style.background = "rgba(255, 255, 255, 0.98)";
+            header.style.boxShadow = "0 5px 20px rgba(13, 74, 125, 0.1)";
+          } else {
+            header.style.background = "rgba(255, 255, 255, 0.95)";
+            header.style.boxShadow = "0 2px 10px rgba(13, 74, 125, 0.1)";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
